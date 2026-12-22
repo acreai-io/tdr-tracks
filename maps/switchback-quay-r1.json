@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "name": "Switchback Quay",
+  "width": 14,
+  "sectors": [
+    {
+      "piece": "chicane",
+      "mirrored": false
+    },
+    {
+      "piece": "sweeper",
+      "mirrored": true
+    },
+    {
+      "piece": "elbow",
+      "mirrored": false
+    },
+    {
+      "piece": "chicane",
+      "mirrored": true
+    },
+    {
+      "piece": "launch",
+      "mirrored": false
+    }
+  ]
+}

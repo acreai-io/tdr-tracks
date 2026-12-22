@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "tracks": [
+    {
+      "id": "switchback-quay",
+      "name": "Switchback Quay",
+      "detail": "Chain two chicanes before the final boost.",
+      "revision": 1
+    },
+    {
+      "id": "cold-front",
+      "name": "Cold Front",
+      "detail": "Carry speed across alternating ice shelves.",
+      "revision": 1
+    },
+    {
+      "id": "orchard-loopback",
+      "name": "Orchard Loopback",
+      "detail": "Link the dirt crescents and straighten the exit.",
+      "revision": 1
+    }
+  ]
+}
