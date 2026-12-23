@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "name": "Wild Card",
+  "width": 14,
+  "sectors": [
+    {
+      "piece": "elbow",
+      "mirrored": true
+    },
+    {
+      "piece": "chicane",
+      "mirrored": false
+    },
+    {
+      "piece": "dirtCrescent",
+      "mirrored": false
+    },
+    {
+      "piece": "iceShelf",
+      "mirrored": true
+    },
+    {
+      "piece": "launch",
+      "mirrored": true
+    },
+    {
+      "piece": "sweeper",
+      "mirrored": false
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "name": "Mud Pie",
+  "width": 17,
+  "sectors": [
+    {
+      "piece": "dirtCrescent",
+      "mirrored": true
+    },
+    {
+      "piece": "dirtCrescent",
+      "mirrored": false
+    },
+    {
+      "piece": "launch",
+      "mirrored": false
+    },
+    {
+      "piece": "elbow",
+      "mirrored": true
+    },
+    {
+      "piece": "chicane",
+      "mirrored": true
+    }
+  ]
+}

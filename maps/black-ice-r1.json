@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "name": "Black Ice",
+  "width": 14,
+  "sectors": [
+    {
+      "piece": "iceShelf",
+      "mirrored": false
+    },
+    {
+      "piece": "elbow",
+      "mirrored": true
+    },
+    {
+      "piece": "chicane",
+      "mirrored": false
+    },
+    {
+      "piece": "iceShelf",
+      "mirrored": true
+    },
+    {
+      "piece": "sweeper",
+      "mirrored": false
+    }
+  ]
+}

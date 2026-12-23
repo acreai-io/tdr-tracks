@@ -2,22 +2,28 @@
   "version": 1,
   "tracks": [
     {
-      "id": "switchback-quay",
-      "name": "Switchback Quay",
-      "detail": "Chain two chicanes before the final boost.",
-      "revision": 1
+      "id": "sugar-rush",
+      "name": "Sugar Rush",
+      "revision": 1,
+      "detail": "Catch both boosts between the bends."
     },
     {
-      "id": "cold-front",
-      "name": "Cold Front",
-      "detail": "Carry speed across alternating ice shelves.",
-      "revision": 1
+      "id": "black-ice",
+      "name": "Black Ice",
+      "revision": 1,
+      "detail": "Slide out of the first ice shelf into a tight right turn."
     },
     {
-      "id": "orchard-loopback",
-      "name": "Orchard Loopback",
-      "detail": "Link the dirt crescents and straighten the exit.",
-      "revision": 1
+      "id": "mud-pie",
+      "name": "Mud Pie",
+      "revision": 1,
+      "detail": "Catch a slide on the double dirt bend and sprint for the line."
+    },
+    {
+      "id": "wild-card",
+      "name": "Wild Card",
+      "revision": 1,
+      "detail": "Link a dirt bend, an ice slide and a final dash."
     }
   ]
 }

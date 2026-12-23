@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "name": "Sugar Rush",
+  "width": 14,
+  "sectors": [
+    {
+      "piece": "chicane",
+      "mirrored": false
+    },
+    {
+      "piece": "launch",
+      "mirrored": false
+    },
+    {
+      "piece": "sweeper",
+      "mirrored": true
+    },
+    {
+      "piece": "launch",
+      "mirrored": true
+    },
+    {
+      "piece": "elbow",
+      "mirrored": false
+    }
+  ]
+}
